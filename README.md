@@ -4,9 +4,9 @@
 
 A practical, industry-oriented programme that takes engineering undergraduates from their first Python program to deployed AI applications.
 
-| Training | Project | Audience | Main tools |
+| Training | Project & Evaluation| Audience | Main tools |
 |---|---|---|---|
-| 16 weeks | 6 weeks | B.Tech and engineering students, all branches | Python, Google Colab, GitHub |
+| 16 weeks | 10 weeks | B.Tech and engineering students, all branches | Python, Google Colab, GitHub |
 
 No strong programming background is assumed. We start from Python fundamentals.
 
@@ -22,6 +22,7 @@ flowchart TD
     F --> G["NLP, Generative AI and RAG<br/>Weeks 14-15"]
     G --> H["Research and career readiness<br/>Week 16"]
     H --> I(["6-week project"])
+    I --> J(["Evaluation"])
 ```
 
 ## Weekly plan
@@ -75,13 +76,6 @@ See the [Project phase guide](docs/project-phase.md).
 - A retrieval-augmented generation (RAG) assistant
 - A final end-to-end project for your portfolio
 
-## Materials
-
-| Week | Material | Status |
-|---:|---|---|
-| 1 | [Assignment (three levels, 100 marks)](weeks/week-01/Week1_Python_Assignment_Three_Levels.ipynb) | Available |
-| 1 | Teaching notebook | In preparation |
-| 2-16 | Notebooks and assignments | Planned |
 
 ## Getting started
 
