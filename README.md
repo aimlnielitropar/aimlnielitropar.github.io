@@ -1,5 +1,3 @@
-![AI/ML Training Programme: 16 weeks of training and 6 weeks of projects](assets/banner.svg)
-
 AI/ML Training Programme
 NIELIT Ropar in collaboration with IIT Ropar
 A practical, industry-oriented programme that takes engineering undergraduates from their first Python program to deployed AI applications.
