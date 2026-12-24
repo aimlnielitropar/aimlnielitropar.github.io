@@ -92,19 +92,7 @@ See the [Project phase guide](docs/project-phase.md).
 3. In Colab, choose **File → Upload notebook**.
 4. Save a copy in your Drive before you start working.
 
-## Repository structure
-
-```text
-.
-├── README.md
-├── assets/banner.svg
-├── docs/
-│   ├── curriculum.md
-│   └── project-phase.md
-└── weeks/
-    └── week-01/
-        └── Week1_Python_Assignment_Three_Levels.ipynb
-```
+ 
 
 ## Academic integrity
 
@@ -112,4 +100,4 @@ Discuss ideas freely, but submit your own work. Declare any AI tool you use, and
 
 ## Contact
 
-Programme coordinator: *[name and official email]*
+Programme coordinator 
